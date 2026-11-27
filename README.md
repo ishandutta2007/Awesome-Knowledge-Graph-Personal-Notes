@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58eVe"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://github.com/ishandutta2007/Awesome-Knowledge-Graph-Personal-Notes/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Knowledge-Graph-Personal-Notes?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Knowledge-Graph-Personal-Notes/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Knowledge-Graph-Personal-Notes?style=social" alt="GitHub_Stars" /></a>
 <a href="https://github.com/ishandutta2007/Awesome-Knowledge-Graph-Personal-Notes/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Knowledge-Graph-Personal-Notes?style=social" alt="GitHub Forks" /></a>
 <a href="https://github.com/ishandutta2007/Awesome-Knowledge-Graph-Personal-Notes/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome" /></a>
 <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
@@ -61,9 +61,9 @@ Commercial, cloud-synced Personal Knowledge Management (PKM) suites, proprietary
 
 ## 🔓 Open-Source Equivalents & Tools (Ranked by Stars)
 
-Free and open-source software (FOSS) networked outliners, local-first Markdown knowledge bases, infinite whiteboard canvases, and self-hosted PKM platforms. All repositories are sorted descending by GitHub star count with live stargazer badges.
+Free and open-source software (FOSS) networked outliners, local-first Markdown knowledge bases, infinite whiteboard canvases, and self-hosted PKM platforms. All repositories are sorted descending by GitHub Stars_Count with live stargazer badges.
 
-| 🌟 Repository & Project | ⭐ Stars | 📋 Description | 🏷️ Category |
+| 🌟 Repository & Project | ⭐ GitHub_Stars | 📋 Description | 🏷️ Category |
 | :--- | :--- | :--- | :--- |
 | **[Excalidraw](https://github.com/excalidraw/excalidraw)** | <a href="https://github.com/excalidraw/excalidraw/stargazers"><img src="https://img.shields.io/github/stars/excalidraw/excalidraw?style=social&color=white" alt="stars" /></a> | 🎨 Open-source virtual hand-drawn style whiteboard widely integrated into PKM tools for visual knowledge mapping. | Visual Whiteboard & Spatial Canvas |
 | **[AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** | <a href="https://github.com/AppFlowy-IO/AppFlowy/stargazers"><img src="https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white" alt="stars" /></a> | 🛠️ Open-source AI workspace built with Flutter and Rust offering databases, wikis, documents, and complete data ownership. | All-in-One Workspace & DB |
@@ -124,7 +124,7 @@ Contributions are warmly welcomed! 💡 Feel free to submit a Pull Request to ad
 
 1. 🍴 Fork the repository.
 2. 🌿 Create a new feature branch (`git checkout -b feature/new-pkm-tool`).
-3. ✍️ Add your project under the appropriate section with its link, description, and star badge.
+3. ✍️ Add your project under the appropriate section with its link, description, and Stars_Badge.
 4. 🚀 Open a Pull Request!
 
 ---
