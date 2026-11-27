@@ -20,6 +20,7 @@ A curated list of top knowledge graph note-taking tools, Personal Knowledge Mana
 
 
 
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
 - [Open-Source Equivalents & Tools](#open-source-equivalents--tools)
@@ -42,33 +43,28 @@ A curated list of top knowledge graph note-taking tools, Personal Knowledge Mana
 
 
 
+## Sector Overview & Market Dynamics
+
+The global Personal Knowledge Management (PKM) and networked thought software sector is estimated at approximately **$2.8 billion**, operating within the broader **$14B–$20B** enterprise knowledge management market with strong 15–18% annual growth driven by AI integrations and knowledge graph adoption. The market dynamics are **highly fragmented** rather than winner-take-all: low distribution barriers and radically divergent user mental models (e.g., local-first Markdown vaults, daily outline logs, spatial whiteboards, and object databases) sustain a dynamic, diverse long-tail ecosystem where specialized indie players thrive alongside venture-backed outliners.
+
+---
+
 ## SaaS/Hosted Platforms
-
-
 
 Commercial, cloud-synced Personal Knowledge Management (PKM) suites, proprietary networked outliners, and hosted visual note-taking platforms.
 
-
-
-* **[TheBrain](https://thebrain.com)** - Proprietary visual knowledge mapping and dynamic thought-graph software built for organizing complex webs of notes and files.
-
-* **[Roam Research](https://roamresearch.com)** - Pioneering cloud-hosted networked thought outliner featuring block-level bi-directional linking and daily notes.
-
-* **[Obsidian & Obsidian Sync](https://obsidian.md)** - Commercial-free core with paid proprietary cloud sync/publish services, graph views, and local Markdown vaults.
-
-* **[Heptabase](https://heptabase.com)** - Visual note-taking SaaS combining infinite whiteboards, spatial cards, and bi-directional knowledge graphs for deep learning.
-
-* **[Capacities](https://capacities.io)** - Cloud-based object-oriented studio for organizing notes, media, people, and ideas as interconnected typed entities.
-
-* **[RemNote](https://remnote.com)** - Hosted all-in-one note-taking and spaced-repetition flashcard platform built on a hierarchical knowledge graph.
-
-* **[Mem.ai](https://mem.ai)** - AI-first cloud workspace that automatically organizes, links, and surfaces personal notes without manual folder structures.
-
-* **[Amplenote](https://amplenote.com)** - Cloud-synced note-taking, bi-directional backlinking, and daily task scheduling app designed for actionable productivity.
-
-* **[Reflect Notes](https://reflect.app)** - End-to-end encrypted, cloud-synced networked note-taking app with backlinks, calendar integration, and AI transcription.
-
-* **[Tana](https://tana.inc)** - Cloud-based knowledge graph workspace combining outliner nodes with structured Supertags and live database views.
+| Product | Description | Pricing (Starting Tier) | Free Tier Limits | Company Size / Valuation / Funding |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Roam Research](https://roamresearch.com)** | Pioneering cloud-hosted networked thought outliner featuring block-level bi-directional linking and daily notes. | **$15/month** (or $180/year; $500/5-yr Believer) | **No free tier**; 31-day free trial (credit card required, full Pro features access during trial) | **$200M Valuation** (Series A, $9M raised; ~$5M estimated ARR) |
+| **[Mem.ai](https://mem.ai)** | AI-first cloud workspace that automatically organizes, links, and surfaces personal notes without manual folder structures. | **$9/month** (Plus plan; historical pricing prior to shutdown) | **25 new notes/month**, 25 AI Agent queries/month, and 25 PDF pages analyzed/month | **$110M Valuation** ($28.6M total funding; $23.5M Series A led by OpenAI Startup Fund) |
+| **[Tana](https://tana.inc)** | Cloud-based knowledge graph workspace combining outliner nodes with structured Supertags and live database views. | **$15/member/month** (billed annually, or $20/month billed monthly) | **Free forever plan** with basic AI search, unlimited botless meetings, and a **30-day searchable meeting history** | **~$28.5M Funding** ($14M Series A in 2025 led by Tola Capital) |
+| **[RemNote](https://remnote.com)** | Hosted all-in-one note-taking and spaced-repetition flashcard platform built on a hierarchical knowledge graph. | **$8/month** (billed annually at $96/year, or $10/month billed monthly) | **Free forever plan** with unlimited basic notes/cards and sync; capped on PDF annotations, Image Occlusion cards, and advanced AI credits | **$2.8M Seed Funding** (backed by General Catalyst; estimated ARR $2M+) |
+| **[Heptabase](https://heptabase.com)** | Visual note-taking SaaS combining infinite whiteboards, spatial cards, and bi-directional knowledge graphs for deep learning. | **$8.99/month** (billed annually at $107.88/year, or $11.99/month billed monthly) | **No permanent personal free tier**; 7-day free trial with full whiteboard and PDF features (free access limited to invited workspace collaborators) | **$2.2M Funding** (Y Combinator backed; profitable / ~$1.2M estimated ARR) |
+| **[TheBrain](https://thebrain.com)** | Proprietary visual knowledge mapping and dynamic thought-graph software built for organizing complex webs of notes and files. | **$15/month** (Pro Service; or $25/seat/month TeamBrain) | **Free forever desktop/mobile app**; private cloud sync capped at **1,000 thoughts** and **100 MB** online attachment storage | **$2.3M Estimated Valuation** ($19M historical venture funding; ~$400K estimated annual revenue) |
+| **[Reflect Notes](https://reflect.app)** | End-to-end encrypted, cloud-synced networked note-taking app with backlinks, calendar integration, and AI transcription. | **$10/month** (billed annually at $120/year, or $15/month billed monthly) | **No free tier**; 14-day free trial with unrestricted access to AI, sync, and graph features | **~$2M Estimated Valuation** (Bootstrapped, fully profitable; ~$320K+ estimated ARR) |
+| **[Capacities](https://capacities.io)** | Cloud-based object-oriented studio for organizing notes, media, people, and ideas as interconnected typed entities. | **$9.99/month** (or ~$8.35/month billed annually at $99.99/year) | **Free Basic plan** with unlimited spaces, objects, and devices; capped at **5 GB total media storage** (then 100 MB/month) | **Bootstrapped / Indie SaaS** (100% user-funded, profitable; no outside venture capital) |
+| **[Amplenote](https://amplenote.com)** | Cloud-synced note-taking, bi-directional backlinking, and daily task scheduling app designed for actionable productivity. | **$5.84/month** (billed annually at $70/year, or $7.99/month billed monthly) | **Free Personal plan** for non-commercial use; capped at **5MB file upload limit** with Graph View & Vault Notes locked | **Bootstrapped / Indie SaaS** (Self-funded, profitable private company; no outside VC) |
+| **[Obsidian & Obsidian Sync](https://obsidian.md)** | Commercial-free core with paid proprietary cloud sync/publish services, graph views, and local Markdown vaults. | **$4/month** (Obsidian Sync Standard billed annually, or $5/mo monthly; Sync Plus at $8/mo) | **Core editor is 100% free forever** for personal & commercial use with unlimited notes/plugins; Sync requires paid tier or 3rd-party sync | **Bootstrapped / Indie Leader** (Self-funded, highly profitable; estimated tens of millions in enterprise value based on millions of active users and Sync revenue) |
 
 
 
